@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SCYPHER 2025 — Posters</title>
+  
+  <link rel="icon" type="image/svg+xml" href="assets/ui/favicon.svg">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Instrument+Serif&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="focus-lock" id="focusLock">Click back on this tab</div>
+
+<div class="frame">
+  <div class="grid" style="grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr;">
+    <div class="card"><div class="tilt" data-tilt data-tilt-scale="1.03"><img src="assets/posters/poster1.svg"></div></div>
+    <div class="card"><div class="tilt" data-tilt data-tilt-scale="1.03"><img src="assets/posters/poster2.png"></div></div>
+    <div class="card"><div class="tilt" data-tilt data-tilt-scale="1.03"><img src="assets/posters/poster3.png"></div></div>
+    <div class="card"><div class="tilt" data-tilt data-tilt-scale="1.03"><img src="assets/posters/poster4.png"></div></div>
+  </div>
+</div>
+
+<a href="portfolio.html" class="nav-arrow nav-left"><img src="assets/ui/arrow-left.png"></a>
+
+<div class="branding">
+  <img src="assets/ui/scypher-2025.png">
+  <div class="brand-text">
+    Late 2025 posters created as example of my visual capabilities. 
+  </div>
+</div>
+
+<div class="footer-controls">
+  <div class="corner-links">
+    <a href="https://linktr.ee/scypherr" target="_blank"><img src="assets/ui/linktree-icon.png" alt="Linktree"></a>
+    <a href="mailto:scypherdesign@outlook.com"><img src="assets/ui/mail-icon.png" alt="Mail"></a>
+  </div>
+  <div class="corner-logo">
+    <img src="assets/ui/scypher-mark.png">
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.0/dist/vanilla-tilt.min.js"></script>
+<script>
+  document.addEventListener("contextmenu", e => e.preventDefault());
+  document.addEventListener("selectstart", e => e.preventDefault());
+  const lock = document.getElementById("focusLock");
+  window.addEventListener("blur", () => lock.style.display = "flex");
+  window.addEventListener("focus", () => lock.style.display = "none");
+</script>
+
+</body>
+</html>

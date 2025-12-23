@@ -1,0 +1,171 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: black;
+  color: white;
+  font-family: 'Inter', sans-serif;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  opacity: 0;
+  animation: fadeIn 0.6s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateX(20px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* ---------- MAIN FRAME ---------- */
+.frame {
+  position: absolute;
+  left: 40px;
+  top: 40px;
+  bottom: 40px;
+  width: 58%;
+  border: 3px solid white;
+  padding: 40px; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+/* ---------- GRID ---------- */
+.grid {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  gap: 20px;
+  /* Changed to 1fr so boxes fill the height of the frame evenly */
+  grid-template-rows: repeat(auto-fit, minmax(0, 1fr)); 
+}
+
+/* ---------- CARD ---------- */
+.card {
+  border: 1px solid white;
+  padding: 20px; /* Base padding */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: black;
+  position: relative;
+  overflow: hidden; 
+}
+
+/* Specific scaling for the Portfolio page */
+.logo2 { grid-column: span 2; }
+.logo5 { 
+  grid-column: span 3; 
+  padding: 40px 60px; /* Extra padding for The Hive to look "farther" */
+}
+
+/* ---------- IMAGE TILT ---------- */
+.tilt {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card img {
+  max-width: 100%;
+  max-height: 100%;
+  /* For posters to look bigger, we use 95% width/height */
+  width: 95%; 
+  height: 95%;
+  object-fit: contain;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Special containment for small logos so they don't stretch */
+.card.square img {
+  width: auto;
+  height: auto;
+  max-width: 80%;
+  max-height: 80%;
+}
+
+/* ---------- RIGHT SIDE BRANDING ---------- */
+.branding {
+  position: absolute;
+  top: 50%;
+  right: 60px;
+  transform: translateY(-50%);
+  width: 30%;
+}
+
+.branding img {
+  width: 100%;
+}
+
+.brand-text {
+  margin-top: 24px;
+  font-family: 'Instrument Serif', serif;
+  font-size: 20px;
+  line-height: 1.4;
+  opacity: 0.85;
+}
+
+/* ---------- FOOTER CONTROLS ---------- */
+.footer-controls {
+  position: absolute;
+  bottom: 40px;
+  right: 40px;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.corner-links {
+  display: flex;
+  gap: 15px;
+}
+
+.corner-links img {
+  height: 22px;
+  width: auto;
+  opacity: 0.7;
+  transition: 0.3s;
+}
+
+.corner-links img:hover { opacity: 1; transform: scale(1.1); }
+
+.corner-logo img {
+  height: 28px;
+  width: auto;
+}
+
+/* ---------- NAVIGATION ---------- */
+.nav-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+}
+
+.nav-right { right: 39%; }
+.nav-left { left: 15px; } /* Moved left arrow slightly more to the edge */
+
+.nav-arrow img { width: 30px; opacity: 0.6; transition: 0.3s; }
+.nav-arrow:hover img { opacity: 1; }
+
+/* ---------- FOCUS LOCK ---------- */
+.focus-lock {
+  position: fixed;
+  inset: 0;
+  background: black;
+  color: white;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Instrument Serif', serif;
+  font-size: 28px;
+  z-index: 9999;
+}

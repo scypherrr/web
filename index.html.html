@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SCYPHER 2025 — Logos</title>
+  
+  <link rel="icon" type="image/svg+xml" href="assets/ui/favicon.svg">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Instrument+Serif&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="focus-lock" id="focusLock">Click back on this tab</div>
+
+<div class="frame">
+  <div class="grid" style="grid-template-rows: 1.2fr 1.2fr 1.5fr;">
+    <div class="card square"><div class="tilt" data-tilt><img src="assets/logos/logo1.svg"></div></div>
+    <div class="card logo2"><div class="tilt" data-tilt><img src="assets/logos/logo2.svg"></div></div>
+    <div class="card"><div class="tilt" data-tilt><img src="assets/logos/logo3.svg"></div></div>
+    <div class="card"><div class="tilt" data-tilt><img src="assets/logos/logo4.svg"></div></div>
+        <div class="card"><div class="tilt" data-tilt><img src="assets/logos/logo6.svg"></div></div>
+    <div class="card logo5"><div class="tilt" data-tilt><img src="assets/logos/logo5.svg"></div></div>
+  </div>
+</div>
+
+<a href="posters.html" class="nav-arrow nav-right"><img src="assets/ui/arrow-right.png"></a>
+
+<div class="branding">
+  <img src="assets/ui/scypher-2025.png">
+  <div class="brand-text">
+    My visual archives of diverse logos i made for different companies and small buisnesses (2025). 
+  </div>
+</div>
+
+<div class="footer-controls">
+  <div class="corner-links">
+    <a href="https://linktr.ee/scypherr" target="_blank"><img src="assets/ui/linktree-icon.png" alt="Linktree"></a>
+    <a href="mailto:scypherdesign@outlook.com"><img src="assets/ui/mail-icon.png" alt="Mail"></a>
+  </div>
+  <div class="corner-logo">
+    <img src="assets/ui/scypher-mark.png">
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.0/dist/vanilla-tilt.min.js"></script>
+<script>
+  document.addEventListener("contextmenu", e => e.preventDefault());
+  document.addEventListener("selectstart", e => e.preventDefault());
+  const lock = document.getElementById("focusLock");
+  window.addEventListener("blur", () => lock.style.display = "flex");
+  window.addEventListener("focus", () => lock.style.display = "none");
+</script>
+
+</body>
+</html>
